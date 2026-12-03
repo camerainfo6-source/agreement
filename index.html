@@ -1,0 +1,713 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7 Janam Love Agreement ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Poppins, sans-serif;
+    color: white;
+    min-height: 100vh;
+    padding: 24px 14px;
+    background:
+    radial-gradient(circle at 15% 10%, #69294f, transparent 35%),
+    radial-gradient(circle at 90% 90%, #382064, transparent 35%),
+    #160d20;
+}
+
+.wrap {
+    max-width: 850px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+header .icon {
+    font-size: 48px;
+}
+
+h1 {
+    font-size: clamp(30px, 6vw, 52px);
+    margin: 5px;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+    color: #ffb4d1;
+    font-size: 1.35em;
+}
+
+header p, .sub {
+    color: #f6d6e5;
+}
+
+.progress {
+    display: flex;
+    gap: 8px;
+    margin: 0 auto 18px;
+    max-width: 650px;
+}
+
+.progress span {
+    height: 7px;
+    flex: 1;
+    border-radius: 10px;
+    background: #ffffff30;
+}
+
+.progress .on {
+    background: linear-gradient(90deg, #ff4f91, #9b5de5);
+}
+
+.card {
+    padding: clamp(20px, 5vw, 38px);
+    border-radius: 25px;
+    border: 1px solid #ffffff35;
+    background: #ffffff12;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 60px #0005;
+}
+
+.stage {
+    display: none;
+}
+
+.stage.active {
+    display: block;
+    animation: up .45s ease;
+}
+
+@keyframes up {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+h2 {
+    text-align: center;
+    margin: 5px 0 8px;
+}
+
+.sub {
+    text-align: center;
+    margin: 0 0 24px;
+    font-size: 14px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffe1ed;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ffffff55;
+    border-radius: 12px;
+    background: white;
+    color: #321b37;
+    font: inherit;
+}
+
+.hint, .notice {
+    font-size: 12px;
+    color: #eac8d9;
+    margin-top: 15px;
+}
+
+.terms {
+    display: grid;
+    gap: 10px;
+}
+
+.term {
+    display: flex;
+    gap: 10px;
+    padding: 13px;
+    border: 1px solid #ffffff30;
+    border-radius: 13px;
+    background: #ffffff0b;
+    align-items: flex-start;
+}
+
+.term input, .agree input {
+    width: 19px;
+    height: 19px;
+    flex: 0 0 19px;
+    accent-color: #ff4f91;
+    margin-top: 3px;
+}
+
+.term label {
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.term b {
+    color: #ffc2da;
+}
+
+.agree {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 15px;
+    padding: 13px;
+    background: #ff4f9122;
+    border-radius: 12px;
+}
+
+.agree label {
+    cursor: pointer;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+button {
+    border: 0;
+    border-radius: 30px;
+    padding: 13px 22px;
+    font: 600 14px Poppins;
+    cursor: pointer;
+}
+
+.primary {
+    color: white;
+    background: linear-gradient(90deg, #ff4f91, #9b5de5);
+    box-shadow: 0 8px 25px #ff4f9140;
+}
+
+.back {
+    color: white;
+    background: #ffffff18;
+    border: 1px solid #ffffff55;
+}
+
+.error {
+    display: none;
+    color: #ffd3e1;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.preview {
+    background: #fff8fc;
+    color: #44213e;
+    border-radius: 17px;
+    padding: 23px;
+    line-height: 1.8;
+}
+
+.preview h3 {
+    text-align: center;
+    color: #c32f78;
+}
+
+.stamp {
+    text-align: center;
+    font: 36px 'Great Vibes';
+    color: #d73583;
+    margin-top: 12px;
+}
+
+.success {
+    text-align: center;
+}
+
+.big {
+    font-size: 75px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% {
+        transform: scale(1.14);
+    }
+}
+
+.success h2 {
+    color: #ffc2da;
+    font-size: 32px;
+}
+
+.success p {
+    line-height: 1.8;
+    color: #f8deea;
+}
+
+.notice {
+    text-align: center;
+}
+
+.success button {
+    margin: 8px;
+}
+
+@media(max-width:580px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .row {
+        flex-direction: column-reverse;
+    }
+
+    .row button {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+<header>
+    <div class="icon">💍💗</div>
+    <h1>7 Janam <span class="script">Love Agreement</span></h1>
+    <p>Ek cute sa promise form — pyaar, hasi, nok-jhok aur lifetime partnership ke naam! ✨</p>
+</header>
+
+<div class="progress">
+    <span class="on" id="bar1"></span>
+    <span id="bar2"></span>
+    <span id="bar3"></span>
+</div>
+
+<main class="card">
+
+<!-- STEP 1: PERSONAL DETAILS -->
+
+<section class="stage active" id="stage1">
+
+    <h2>🌷 Step 1: Wife Jiii ki Details</h2>
+    <p class="sub">Apni details fill kijiye, madam ji!</p>
+
+    <form id="detailsForm">
+
+        <div class="grid">
+
+            <div class="field full">
+                <label>Wife ka poora naam *</label>
+                <input id="wife" required placeholder="Example: Ayesha Khan">
+            </div>
+
+            <div class="field">
+                <label>Father's name *</label>
+                <input id="father" required placeholder="Father ka naam">
+            </div>
+
+            <div class="field">
+                <label>Mother's name *</label>
+                <input id="mother" required placeholder="Mother ka naam">
+            </div>
+
+            <div class="field">
+                <label>Age *</label>
+                <input id="age" type="number" min="18" max="100" required placeholder="Age">
+            </div>
+
+            <div class="field">
+                <label>Gender *</label>
+                <select id="gender" required>
+                    <option value="">Select gender</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+        </div>
+
+        <p class="hint">
+            * Sirf wahi details bharein jo share karna comfortable ho.
+        </p>
+
+        <div class="error" id="error1">
+            Please sabhi required details sahi se fill karein.
+        </div>
+
+        <div class="row">
+            <span></span>
+            <button class="primary" type="submit">
+                Continue to Terms ❤️
+            </button>
+        </div>
+
+    </form>
+</section>
+
+<!-- STEP 2: TERMS AND CONDITIONS -->
+
+<section class="stage" id="stage2">
+
+    <h2>📜 Step 2: 10 Cute Terms & Conditions</h2>
+    <p class="sub">
+        Husband aur Wife Jiii ke beech pyaar bhara agreement 😄
+    </p>
+
+    <div class="terms" id="terms">
+
+        <div class="term">
+            <input type="checkbox">
+            <label>
+                <b>1. Smile Guarantee:</b>
+                Roz kam se kam ek baar ek-doosre ko smile karwana compulsory hai.
+            </label>
+        </div>
+
+        <div class="term">
+            <input type="checkbox">
+            <label>
+                <b>2. Chai/Coffee Treaty:</b>
+                Mood off ho toh pehle pyaar se chai ya coffee offer ki jayegi.
+            </label>
+        </div>
+
+        <div class="term">
+            <input type="checkbox">
+            <label>
+                <b>3. Nok-Jhok Rule:</b>
+                Chhoti si ladai allowed hai, lekin good night se pehle sulah ki koshish zaroor hogi.
+            </label>
+        </div>
+
+        <div class="term">
+            <input type="checkbox">
+            <label>
+                <b>4. Compliment Duty:</b>
+                “Aaj achhe lag rahe ho” bolne par koi tax nahi lagega.
+            </label>
+        </div>
+
+        <div class="term">
+            <input type="checkbox">
+            <label>
+                <b>5. Food Sharing:</b>
+                Last bite ka faisla pyaar se hoga; bina pooche plate saaf nahi karni. 😋
+            </label>
+        </div>
+
+        <div class="term">
+            <input type="checkbox">
+            <label>
+                <b>6. Secret Keeper:</b>
+                Ek-doosre ki personal baatein safe rahengi; trust hamesha first.
+            </label>
+        </div>
+
+        <div class="term">
+            <input type="checkbox">
+            <label>
+                <b>7. Phone-Free Time:</b>
+                Roz kuch waqt screen side mein rakhkar sirf ek-doosre ko dena hai.
+            </label>
+        </div>
+
+        <div class="term">
+            <input type="checkbox">
+            <label>
+                <b>8. Support Promise:</b>
+                Achhe din ho ya tough time, ek-doosre ki team bankar rehna hai.
+            </label>
+        </div>
+
+        <div class="term">
+            <input type="checkbox">
+            <label>
+                <b>9. Birthday Special:</b>
+                Birthday par wish, hug aur favourite treat ki poori koshish hogi. 🎂
+            </label>
+        </div>
+
+        <div class="term">
+            <input type="checkbox">
+            <label>
+                <b>10. Seven-Life Clause:</b>
+                Har janam ka pata nahi, par is janam mein ek-doosre ka khayal zaroor rakhna hai. ❤️
+            </label>
+        </div>
+
+    </div>
+
+    <div class="agree">
+        <input type="checkbox" id="agreeAll">
+        <label for="agreeAll">
+            Maine saari 10 conditions padh li hain aur pyaar se agree karta/karti hoon. 💗
+        </label>
+    </div>
+
+    <div class="error" id="error2">
+        Aage badhne ke liye saari 10 conditions aur agreement checkbox tick karein.
+    </div>
+
+    <div class="row">
+        <button class="back" onclick="showStage(1)">← Back</button>
+        <button class="primary" onclick="toPreview()">
+            Accept & Continue 💍
+        </button>
+    </div>
+
+</section>
+
+<!-- STEP 3: DECLARATION -->
+
+<section class="stage" id="stage3">
+
+    <h2>💌 Step 3: Your Love Declaration</h2>
+    <p class="sub">
+        Aapki bhari hui details se declaration tayyar hai.
+    </p>
+
+    <div class="preview" id="preview"></div>
+
+    <div class="row">
+        <button class="back" onclick="showStage(2)">← Back</button>
+
+        <button class="primary" onclick="submitAgreement()">
+            Submit My Love Agreement ❤️
+        </button>
+    </div>
+
+</section>
+
+<!-- STEP 4: SUCCESS -->
+
+<section class="stage" id="stage4">
+
+    <div class="success">
+
+        <div class="big">💖💍</div>
+
+        <p>OFFICIALLY… IN THIS LITTLE LOVE STORY!</p>
+
+        <h2>Congratulations!</h2>
+
+        <p id="successText"></p>
+
+        <h2 class="script">
+            Aap 7 janam ke liye book ho chuki hain! ❤️
+        </h2>
+
+        <p>
+            Booking ka matlab: lifetime pyaar, respect,
+            hasi-mazaak, support aur unlimited cute moments
+            — dono ki marzi aur khushi ke saath. 🥰
+        </p>
+
+        <button class="primary" onclick="window.print()">
+            Print Love Agreement 🖨️
+        </button>
+
+        <button class="back" onclick="location.reload()">
+            Start Again ↻
+        </button>
+
+    </div>
+
+</section>
+
+</main>
+
+<p class="notice">
+    Developed By Sharukh Sir Tech Career Academy
+</p>
+
+</div>
+
+<script>
+
+// Personal details
+const ids = ['wife','father','mother','age','gender'];
+const details = {};
+
+// Change form stages
+function showStage(n) {
+
+    document.querySelectorAll('.stage').forEach(s => {
+        s.classList.remove('active');
+    });
+
+    document.getElementById('stage' + n).classList.add('active');
+
+    for(let i = 1; i <= 3; i++) {
+
+        document.getElementById('bar' + i)
+        .classList.toggle('on', i <= Math.min(n,3));
+
+    }
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+
+// Submit personal details
+document.getElementById('detailsForm')
+.addEventListener('submit', function(e) {
+
+    e.preventDefault();
+
+    if(!e.target.reportValidity()) {
+        return;
+    }
+
+    ids.forEach(id => {
+        details[id] = document.getElementById(id).value.trim();
+    });
+
+    showStage(2);
+
+});
+
+// Select all conditions
+const checks = [
+    ...document.querySelectorAll('#terms input')
+];
+
+const all = document.getElementById('agreeAll');
+
+all.addEventListener('change', () => {
+
+    checks.forEach(c => {
+        c.checked = all.checked;
+    });
+
+});
+
+// Individual checkbox checking
+checks.forEach(c => {
+
+    c.addEventListener('change', () => {
+
+        all.checked = checks.every(x => x.checked);
+
+    });
+
+});
+
+// Prevent HTML injection in user details
+function esc(v) {
+
+    return String(v).replace(/[&<>"']/g, c => ({
+
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+
+    }[c]));
+
+}
+
+// Generate declaration
+function toPreview() {
+
+    if(!checks.every(c => c.checked) || !all.checked) {
+
+        document.getElementById('error2').style.display = 'block';
+        return;
+
+    }
+
+    document.getElementById('error2').style.display = 'none';
+
+    document.getElementById('preview').innerHTML = `
+
+        <h3>💗 7 Janam Love Declaration 💗</h3>
+
+        <p>
+            <b>I am ${esc(details.wife)}</b>,
+            D/O <b>${esc(details.father)}</b>,
+        </p>
+
+        <p>
+            and my mother's name is
+            <b>${esc(details.mother)}</b>.
+        </p>
+
+        <p>
+            Age: <b>${esc(details.age)}</b> |
+            Gender: <b>${esc(details.gender)}</b>
+        </p>
+
+        <p>
+            Main pyaar, respect, honesty, hasi-mazaak
+            aur ek-doosre ka saath nibhane ka cute sa
+            promise karti/karta hoon.
+        </p>
+
+        <p>
+            Upar di gayi 10 conditions maine padh li hain
+            aur apni marzi se accept ki hain.
+        </p>
+
+        <div class="stamp">
+            Forever & Always ❤️
+        </div>
+
+    `;
+
+    showStage(3);
+
+}
+
+// Final submit
+function submitAgreement() {
+
+    document.getElementById('successText').textContent =
+
+    'Congratulations ' + details.wife +
+    '! Aapka cute sa 7 Janam Love Agreement successfully complete ho gaya.';
+
+    showStage(4);
+
+}
+
+</script>
+
+</body>
+</html>
